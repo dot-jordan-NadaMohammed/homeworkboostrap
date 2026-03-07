@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>E-Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+.card img{
+height:200px;
+object-fit:cover;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+<div class="container">
+
+<a class="navbar-brand" href="#">E-Shop</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Shop</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Cart</a>
+</li>
+
+</ul>
+
+</div>
+</nav>
+
+
+<div class="container mt-4">
+
+<h2 class="text-center mb-4">Featured Products</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" class="card-img-top">
+<div class="card-body">
+<h5>Product 1</h5>
+<h4>$29.99</h4>
+<button class="btn btn-primary">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src="data:image/jpeg;base64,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" class="card-img-top">
+<div class="card-body">
+<h5>Product 2</h5>
+<h4>$59.99</h4>
+<button class="btn btn-primary">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+
+
+<h2 class="text-center mt-5 mb-4">Latest Arrivals</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src=https://i5.walmartimages.com/seo/Lenovo-Tab-M11-11-in-Tablet-64-GB-Android-Luna-Grey_9c4759ae-5954-48b8-a9d3-875651883b6e.4f8110ceb8f31f0f636267a3b3f74936.jpeg    class="card-img-top">
+<div class="card-body">
+<h5>Product 3</h5>
+<h4>$39.99</h4>
+<button class="btn btn-primary">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac" class="card-img-top">
+    <div class="card-body">
+<h5>Product 4</h5>
+<h4>$79.99</h4>
+<button class="btn btn-primary">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+
+
+<h2 class="text-center mt-5 mb-4">On Sale</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28" class="card-img-top">
+<div class="card-body">
+<h5>Product 5</h5>
+<p><del>$49.99</del> <span class="text-danger fs-4">$34.99</span></p>
+<button class="btn btn-danger">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 mb-4">
+<div class="card text-center">
+<img src="https://sony.scene7.com/is/image/sonyglobalsolutions/Headphones_Product-finder_WH-1000XM6?$productFinder$&fmt=png-alpha" class="card-img-top">    
+<div class="card-body">
+<h5>Product 6</h5>
+<p><del>$59.99</del> <span class="text-danger fs-4">$44.99</span></p>
+<button class="btn btn-danger">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+© 2024 E-Shop · Privacy Policy · Terms of Service
+</footer>
+
+</body>
+</html>
